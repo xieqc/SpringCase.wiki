@@ -1,0 +1,16 @@
+Welcome to the SpringCase wiki!
+https://www.activiti.org/userguide/#download
+'com.h2database:h2:1.4.199',
+            'de.odysseus.juel:juel-api:2.2.7',
+            'de.odysseus.juel:juel-impl:2.2.7',
+            'de.odysseus.juel:juel-spi:2.2.7',
+            'org.activiti:activiti-engine:6.0.0',
+            'org.activiti:activiti-spring:6.0.0',
+            'org.activiti:activiti-rest:6.0.0',
+            'org.activiti:activiti-common-rest:6.0.0',
+            'org.activiti:activiti-form-api:6.0.0',
+            'org.activiti:activiti-dmn-api:6.0.0',
+            'org.activiti:activiti-image-generator:6.0.0',
+            'org.activiti:activiti-process-validation:6.0.0',
+            'org.activiti:activiti-bpmn-model:6.0.0',
+            'org.activiti:activiti-bpmn-converter:6.0.0',
